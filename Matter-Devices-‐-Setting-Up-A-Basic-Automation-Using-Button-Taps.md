@@ -42,8 +42,8 @@ Finally, complete the trigger by filling in the button Entity as shown below.
 You'll be tempted to  take a shortcut of selecting the "Event Type" attribute and a "To" value like "Pressed 2 times". Don't do it! This will cause the automation to be unreliable.
 - The reason for this is that a HomeAssistant State Change trigger requires that the state *change*.
 - If you leave the Attribute and "To" fields blank, a state change occurs based on the *time* of the event, so every button press is a state change.
-- If you fill in the Attribute and "To" fields, a state change only occurs if the event is not the same as the prior one. So, for example, if you have a double-press event, followed by another double-press event hours later, only the first one is a "change".  Rarely, if ever, is that what you want!
-- You'll detect which button event occurs as a later-evaluated "Condition"
+- If you fill in the Attribute and "To" fields, a state change only occurs if the event's specific attribute values are not the same as the prior ones. So, for example, if you have a double-press event, followed by another double-press event hours later, only the first one is a "change" and causes a trigger, while the second double-press has the same EventType so it doesn't trigger.  Rarely, if ever, is that what you want!
+- You'll detect which button event occurred using a later-evaluated "State Condition" test in the "Then Do" action block of the Automation.
 
 ![image](https://github.com/user-attachments/assets/7fde46b3-ac4f-4048-ad9a-bc6e85909c2a)
 
