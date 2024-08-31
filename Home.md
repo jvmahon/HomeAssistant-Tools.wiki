@@ -1,4 +1,4 @@
 Welcome to the HomeAssistant-Tools wiki!
 
-[Home Assistant Tools and Tips](Home-Assistant-Tools-and-Tips)
+[Matter - Setting up a basic automation using Button Taps](Matter-Devices-‐-Setting-Up-A-Basic-Automation-Using-Button-Taps)
 
