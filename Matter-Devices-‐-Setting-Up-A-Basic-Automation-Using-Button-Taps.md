@@ -1,6 +1,6 @@
 # Using Automations with Matter Button Devices
 
-Note that for the Inovelli VTM31, you can find a blueprint here: [jay-kub/inovelli-matter-switch-tap-sequences.yaml](https://github.com/jay-kub/inovelli-matter-switch-tap-sequences) that sets up all the options for a HomeAssistant automation and works with all 3 buttons in a single automation. If you're using that device, you should check out the blueprint as it makes setup of automations much easier. 
+Note that for the Inovelli VTM31, you can find a blueprint here: [Blueprint for Inovelli Matter Switch Devices](https://github.com/jvmahon/HomeAssistant-Tools/blob/main/inovelli_matter_switch_tap_sequences.yaml) that sets up all the options for a HomeAssistant automation and works with all 3 buttons in a single automation. If you're using that device, you should check out the blueprint as it makes setup of automations much easier. 
 
 
 ## Purpose
